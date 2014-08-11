@@ -6,6 +6,16 @@ Make sure the tests pass, the gemspec lists all files and the gem installs:
     rake gemspec_check
     rake install
 
+## Cross compile setup
+
+Fedora:
+
+    sudo yum install mingw64-gcc-c++
+
+Then follow instructions for [rake-compiler](https://github.com/luislavena/rake-compiler). To build a cross-ruby version 1.9.3-p547, you will need to have a 1.9.3 ruby installed (e.g. with `rbenv install 1.9.3-p547`). Also note that you may have to set HOST:
+
+    rake-compiler cross-ruby HOST=x86_64-w64-mingw32 VERSION=1.9.3-p547
+
 ## Release
 
 Create release commits:
