@@ -25,18 +25,22 @@ Create release commits:
 * Update `CHANGES.md` and commit
 * Bump version in `lib/taglib/version.rb` and commit
 
+Tag and push the release:
+
+    rake release
+
+### Windows binary gem
+
+Currently broken, see https://github.com/robinst/taglib-ruby/issues/62
+
 Create the Windows binary gem:
 
     rake clean cross native gem
 
 The gem will end up in `pkg/taglib-ruby-VERSION-x86-mingw32.gem`. Test it by installing it on Windows and running the tests in the installation directory.
 
-Tag and push the release:
-
-    rake release
-
-Push the Windows binary gem:
-
+After running rake release, push the gem:
+    
     gem push pkg/taglib-ruby-VERSION-x86-mingw32.gem
 
 ## After release
