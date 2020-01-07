@@ -8,6 +8,8 @@ Make sure the tests pass, the gemspec lists all files and the gem installs:
 
 ## Cross compile setup
 
+Currently broken, see https://github.com/robinst/taglib-ruby/issues/62
+
 Fedora:
 
     sudo yum install mingw64-gcc-c++
