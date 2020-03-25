@@ -22,12 +22,12 @@ Then follow instructions for [rake-compiler](https://github.com/luislavena/rake-
 
 Create release commits:
 
-* Update `CHANGES.md` and commit
+* Update `CHANGELOG.md` and commit
 * Bump version in `lib/taglib/version.rb` and commit
 
 Tag and push the release:
 
-    rake release
+    bundle exec rake release
 
 ### Windows binary gem
 
