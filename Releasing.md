@@ -2,9 +2,9 @@
 
 Make sure the tests pass, the gemspec lists all files and the gem installs:
 
-    rake clean compile test
-    rake gemspec_check
-    rake install
+    bundle exec rake clean compile test
+    bundle exec rake gemspec_check
+    bundle exec rake install
 
 ## Cross compile setup
 
