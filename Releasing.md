@@ -23,7 +23,7 @@ Then follow instructions for [rake-compiler](https://github.com/luislavena/rake-
 Create release commits:
 
 * Update `CHANGELOG.md` and commit
-* Bump version in `lib/taglib/version.rb` and commit
+* Bump version in `lib/taglib/version.rb` and commit (don't have to push, `rake release` will do that)
 
 Tag and push the release:
 
